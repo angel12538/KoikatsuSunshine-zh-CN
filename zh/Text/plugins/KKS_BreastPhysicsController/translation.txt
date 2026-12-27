@@ -1,0 +1,9 @@
+// KKS_BreastPhysicsController.dll
+#enable fallback
+Plain=私服
+Tops=上衣
+Damping=阻尼
+to=至
+cf_j_bust{{A}}_L=胸部骨骼 {{A}}
+cf_d_siri{{A}}_L=臀部根部骨骼 {{A}}
+cf_j_siri_L_{{A}}=臀部骨骼 {{A}}

@@ -1,0 +1,5 @@
+// FreeH 选人界面：调整「使用电动按摩棒也不会拒绝？」所在栏位字号（原 24 → 21），避免 13 字译文折行溢出
+/FreeHScene/Canvas/Panel/Normal/FemaleInfomation/Frame/Massage/title=ChangeFontSize(21)
+/FreeHScene/Canvas/Panel/Masturbation/FemaleInfomation/Frame/Massage/title=ChangeFontSize(21)
+/FreeHScene/Canvas/Panel/Lesbian/FemaleInfomation/Frame/Massage/title=ChangeFontSize(21)
+/FreeHScene/Canvas/Panel/3P/main/FemaleInfomation/Frame/Massage/title=ChangeFontSize(21)
