@@ -41,6 +41,7 @@ sr:"^<color\=#00ffffa0>(?<act>[^<]+?)</color>  <color\=#ffff00a0>(?<name_i>[^<]+
 sr:"^Could not load shader:(?<shader_i>[\S\s]+)$"="无法加载着色器:${shader_i}"
 
 r:^本日残り(\d+)回$=今日剩余$1次
+r:^(\d+)回$=$1次
 r:^残り(\d+)個$=剩余$1个
 r:"^パターン (\d+)$"=模式 $1
 r:"^服装 (\d+)$"=服装 $1

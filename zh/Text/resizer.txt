@@ -3,3 +3,8 @@
 /FreeHScene/Canvas/Panel/Masturbation/FemaleInfomation/Frame/Massage/title=ChangeFontSize(21)
 /FreeHScene/Canvas/Panel/Lesbian/FemaleInfomation/Frame/Massage/title=ChangeFontSize(21)
 /FreeHScene/Canvas/Panel/3P/main/FemaleInfomation/Frame/Massage/title=ChangeFontSize(21)
+// 教程「关于向导」第 1 页：单字助词「や」与爱称选择页五十音「や=ya」同场景共用键，仅隐藏教程页该节点以兼顾两处显示
+/Tutorial_H(Clone)/BG/Panel/Main/Guide/Page 1/Contents1/Text (TMP)=ChangeFontSize(0)
+/Tutorial_H/BG/Panel/Main/Guide/Page 1/Contents1/Text (TMP)=ChangeFontSize(0)
+/Tutorial(Clone)/BG/Panel/Main/Guide/Page 1/Contents1/Text (TMP)=ChangeFontSize(0)
+/Tutorial/BG/Panel/Main/Guide/Page 1/Contents1/Text (TMP)=ChangeFontSize(0)
