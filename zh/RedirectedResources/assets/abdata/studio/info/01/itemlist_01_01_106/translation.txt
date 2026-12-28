@@ -1,9 +1,10 @@
 //
 // Dumped for Koikatsu Sunshine v1.0.1 (KoikatsuSunshine) by KKS_TextDump v1.4.5.0
 //
+// 注：原文与中文相同且无假名的条目在译文末尾附加了 XUnity 原生重定向标记 U+180E，以防止 FromLanguage=auto 二次机翻
 屋外更衣室=户外更衣室
-小屋1=小屋1
-小屋2=小屋2
+小屋1=小屋1᠎
+小屋2=小屋2᠎
 お社=神社
 お社の塀=神社的围墙
 木造橋=木桥

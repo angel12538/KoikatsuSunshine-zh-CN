@@ -1,13 +1,14 @@
 //
 // Dumped for Koikatsu Sunshine v1.0.1 (KoikatsuSunshine) by KKS_TextDump v1.4.5.0
 //
+// 注：原文与中文相同且无假名的条目在译文末尾附加了 XUnity 原生重定向标记 U+180E，以防止 FromLanguage=auto 二次机翻
 カメラ=镜头
-上=上
-右上=右上
-右=右
-右下=右下
-下=下
-左下=左下
-左=左
-左上=左上
+上=上᠎
+右上=右上᠎
+右=右᠎
+右下=右下᠎
+下=下᠎
+左下=左下᠎
+左=左᠎
+左上=左上᠎
 そらす=移开视线

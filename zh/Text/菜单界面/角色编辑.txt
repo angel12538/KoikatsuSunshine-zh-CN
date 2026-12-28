@@ -1392,3 +1392,4 @@ SoS=SoS 标志
 BP SAC Dong=BP SAC Dong 款式
 BP Cartoon=BP 卡通风格
 BP Bubblegum=BP 泡泡糖风格
+左クリックで適用=左键点击应用

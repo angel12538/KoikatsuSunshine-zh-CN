@@ -1,6 +1,7 @@
 //
 // Dumped for Koikatsu Sunshine v1.0.1 (KoikatsuSunshine) by KKS_TextDump v1.4.5.0
 //
+// 注：原文与中文相同且无假名的条目在译文末尾附加了 XUnity 原生重定向标记 U+180E，以防止 FromLanguage=auto 二次机翻
 立ち１=站姿１
 立ち２=站姿２
 立ち３=站姿３
@@ -26,6 +27,6 @@
 寝６=躺姿６
 寝７=躺姿７
 寝８=躺姿８
-椅子１=椅子１
-椅子２=椅子２
-椅子３=椅子３
+椅子１=椅子１᠎
+椅子２=椅子２᠎
+椅子３=椅子３᠎

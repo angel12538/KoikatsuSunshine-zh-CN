@@ -1,6 +1,7 @@
 //
 // Dumped for Koikatsu Sunshine v1.0.1 (KoikatsuSunshine) by KKS_TextDump v1.4.5.0
 //
+// 注：原文与中文相同且无假名的条目在译文末尾附加了 XUnity 原生重定向标记 U+180E，以防止 FromLanguage=auto 二次机翻
 体のトップ=身体顶端
 体幹2=躯干2
 体幹１=躯干１
@@ -11,9 +12,9 @@
 上腕=上臂
 親指=拇指
 人差し指=食指
-中指=中指
+中指=中指᠎
 薬指=无名指
-小指=小指
+小指=小指᠎
 胸補助=胸部辅助
 玉=蛋蛋
 後髪=后发

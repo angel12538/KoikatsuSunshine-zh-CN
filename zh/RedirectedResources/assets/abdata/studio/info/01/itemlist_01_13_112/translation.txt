@@ -1,10 +1,11 @@
 //
 // Dumped for Koikatsu Sunshine v1.0.1 (KoikatsuSunshine) by KKS_TextDump v1.4.5.0
 //
+// 注：原文与中文相同且无假名的条目在译文末尾附加了 XUnity 原生重定向标记 U+180E，以防止 FromLanguage=auto 二次机翻
 キャンプの火=营火
 水槽の泡=水槽气泡
 お風呂の湯気=浴室蒸汽
 水しぶき=水花
 海(夕方)=海(傍晚)
 海(夜)=海(夜晚)
-水面=水面
+水面=水面᠎

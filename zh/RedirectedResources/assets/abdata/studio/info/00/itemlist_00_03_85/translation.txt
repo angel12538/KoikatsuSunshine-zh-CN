@@ -1,8 +1,9 @@
 //
 // Dumped for Koikatsu Sunshine v1.0.1 (KoikatsuSunshine) by KKS_TextDump v1.4.5.0
 //
+// 注：原文与中文相同且无假名的条目在译文末尾附加了 XUnity 原生重定向标记 U+180E，以防止 FromLanguage=auto 二次机翻
 竹=竹子
-竹台=竹台
+竹台=竹台᠎
 竹半分=半截竹子
 竹食器=竹制餐具
 タライ=木盆

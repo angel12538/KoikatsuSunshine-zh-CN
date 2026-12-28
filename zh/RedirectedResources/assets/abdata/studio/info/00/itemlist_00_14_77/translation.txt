@@ -1,11 +1,12 @@
 //
 // Dumped for Koikatsu Sunshine v1.0.1 (KoikatsuSunshine) by KKS_TextDump v1.4.5.0
 //
+// 注：原文与中文相同且无假名的条目在译文末尾附加了 XUnity 原生重定向标记 U+180E，以防止 FromLanguage=auto 二次机翻
 シンプルコア1=简约核心1
 シンプルコア2=简约核心2
 電球=灯泡
 電球(細)=灯泡(细)
-球体=球体
+球体=球体᠎
 円柱(細)=圆柱(细)
 円柱=圆柱
 円柱(溝あり)=圆柱(带槽)

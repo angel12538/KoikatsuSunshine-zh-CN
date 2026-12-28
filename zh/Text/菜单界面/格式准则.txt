@@ -42,6 +42,8 @@ sr:"^Could not load shader:(?<shader_i>[\S\s]+)$"="无法加载着色器:${shade
 
 r:^本日残り(\d+)回$=今日剩余$1次
 r:^残り(\d+)個$=剩余$1个
+r:"^パターン (\d+)$"=模式 $1
+r:"^服装 (\d+)$"=服装 $1
 sr:^スロット(\d+)=槽位$1
 sr:^話題\s*(?<color_open>[<]color[^>]+[>])\s*『(?<topic_name>[^』]+)』\s*(?<color_close>[<]\/color[>])\s*を入手した。$=已取得话题${color_open}“${topic_name}”${color_close}。
 //sr:^話題\s*(?<color_open>[<]color[^>]+[>])\s*『(?<topic_name>[^』]+)』\s*(?<color_close>[<]\/color[>])\s*を入手した。$=Topic ${color_open}“${topic_name}”${color_close} obtained.
@@ -49,6 +51,10 @@ sr:^話題\s*(?<color_open>[<]color[^>]+[>])\s*『(?<topic_name>[^』]+)』\s*(?
 // 地图、场景与地点名称
 sr:"^(?<place>[^\r\n]+),[ \t]*(?<color_i><color\=[^>]+>)?屋内(?<end_i></color>)?\z"=${place}，${color_i}室内${end_i}
 sr:"^(?<place>[^\r\n]+),[ \t]*(?<color_i><color\=[^>]+>)?屋外(?<end_i></color>)?\z"=${place}，${color_i}室外${end_i}
+sr:"^(?<place>[^\r\n/]+)/朝\z"=${place}／早晨
+sr:"^(?<place>[^\r\n/]+)/昼\z"=${place}／白天
+sr:"^(?<place>[^\r\n/]+)/夕\z"=${place}／傍晚
+sr:"^(?<place>[^\r\n/]+)/夜\z"=${place}／夜晚
 
 // 镜头参数与灯光
 LockToTargetNoRoll=锁定目标（不滚转）

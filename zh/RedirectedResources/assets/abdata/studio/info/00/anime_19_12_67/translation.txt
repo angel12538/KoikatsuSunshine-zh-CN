@@ -1,13 +1,14 @@
 //
 // Dumped for Koikatsu Sunshine v1.0.1 (KoikatsuSunshine) by KKS_TextDump v1.4.5.0
 //
+// 注：原文与中文相同且无假名的条目在译文末尾附加了 XUnity 原生重定向标记 U+180E，以防止 FromLanguage=auto 二次机翻
 駄々っ子=耍赖
 壁押し=推墙
 ジタバタ=手脚乱扑腾
 もつ=拿着
 応援=加油助威
 荒ぶる鷹のポーズ=狂暴之鹰姿势
-why=why
+why=为什么
 イエッサ=是，长官
 やすめ=稍息
 エッヘン=得意叉腰

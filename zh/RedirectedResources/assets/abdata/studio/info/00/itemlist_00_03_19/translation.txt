@@ -1,8 +1,9 @@
 //
 // Dumped for Koikatsu Sunshine v1.0.1 (KoikatsuSunshine) by KKS_TextDump v1.4.5.0
 //
+// 注：原文与中文相同且无假名的条目在译文末尾附加了 XUnity 原生重定向标记 U+180E，以防止 FromLanguage=auto 二次机翻
 ポール=柱杆
 野点傘=户外茶会伞
 ウサギの置物=兔子摆件
 狸の置物=狸猫摆件
-木箱=木箱
+木箱=木箱᠎

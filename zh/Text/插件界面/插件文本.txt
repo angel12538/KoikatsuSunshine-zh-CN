@@ -1520,6 +1520,8 @@ Show ANBL=显示 ANBL
 Always On=始终开启
 ANBL v1.0.7 - Simple Mode=ANBL v1.0.7 - 简易模式
 AmazingNewBoneLogic v1.0.7=AmazingNewBoneLogic v1.0.7
+ANBL v{{A}} - Simple Mode=ANBL v{{A}} - 简易模式
+AmazingNewBoneLogic v{{A}}=AmazingNewBoneLogic v{{A}}
 ANBL Bone Editor=ANBL 骨骼编辑器
 Select Destination Slot=选择目标栏位
 Add Always On Input=添加始终开启输入
@@ -2220,6 +2222,8 @@ Vertical=垂直
 Failed to initialize: =初始化失败：
 Male Gauge: =男性槽：
 Female Gauge: =女性槽：
+Male Gauge: {{A}}=男性槽：{{A}}
+Female Gauge: {{A}}=女性槽：{{A}}
 Selected girl name: =所选女孩名字：
 Relationship level: =关系等级：
 Favor: =好感：
@@ -2461,6 +2465,14 @@ Shoes: On=鞋子：穿着
 Shoes: Shift=鞋子：拨开
 Shoes: Hang=鞋子：挂着
 Shoes: Off=鞋子：脱下
+Top: None=上装：无
+Bottom: None=下装：无
+Bra: None=胸罩：无
+Underwear: None=内裤：无
+Gloves: None=手套：无
+Pantyhose: None=裤袜：无
+Legwear: None=袜子：无
+Shoes: None=鞋子：无
 Acc slots toggled off in one outfit will remain toggled off in others.=在一套服装中关闭的饰品栏位在其他服装中也保持关闭。
 If disabled, the accs sync up to the vanilla buttons on outfit change.=禁用时，更换服装后饰品会与原版按钮同步。
 Adds buttons to the menu that allow quickly switching between clothing sets. Same as using the clothing dropdown.=在菜单中添加可快速切换服装套装的按钮。与使用服装下拉菜单相同。
@@ -2471,6 +2483,7 @@ M Slot =M 栏位
 S Slot =S 栏位
 M Slot {{A}}: On=M 栏位 {{A}}：开启
 M Slot {{A}}: Off=M 栏位 {{A}}：关闭
+S Slot {{A}}: On=S 栏位 {{A}}：开启
 
 // KKS_ClothingUnlocker.dll
 Clothing Unlocker {{A}}\n...=服装解锁器 {{A}}\n...
@@ -2550,6 +2563,7 @@ Edit this only when any plugin maker tells you to do so. Fill in the GUIDs, and 
 Unrecognized=无法识别
 Show Selection=显示所选
 Iris Overlay=虹膜叠加层
+在Maker中換衣服時，你可能會在此遇到錯誤。\n換衣服的實作是先讀衣裝存檔到假人身上，再把需要的部份扒過來。\n而KKSAPI設計考量為「在Maker中只會載入一個角色」，這導致依賴於KKSAPI的插件無法成功初始化假人。\n如果你碰到問題請試著安裝IllusionFixes.NullChecks，它可以簡單的繞過問題。因為假人不使用到其它未支援的插件資料，它們的初始化失敗並不影響到換衣成果。=在角色编辑器中换衣服时，你可能会在此遇到错误。\n换衣服的实现方式是先读取服装存档到假人身上，再把需要的部分提取过来。\n而 KKSAPI 的设计前提是“在角色编辑器中只会载入一个角色”，这导致依赖 KKSAPI 的插件无法成功初始化假人。\n如果你碰到问题请尝试安装 IllusionFixes.NullChecks，它可以简单地绕过该问题。因为假人不会使用到其他未支持的插件数据，它们的初始化失败并不影响换衣结果。
 Add Mode=追加模式
 Chara Overlays=角色叠加层
 上衣=上衣
@@ -4156,6 +4170,10 @@ KKS_HCtrl 抽插控制{{A}}=KKS_HCtrl 抽插控制{{A}}
 男性高潮前=男性高潮前
 自动强度=自动强度
 自动禁用=自动禁用
+KKS_HCtrl 抽插控制=KKS_HCtrl 抽插控制
+慢速=慢速
+快速=快速
+全速=全速
 
 // KKS_HeightBar.dll
 HeightBarX {{A}}\n...=身高测量条（HeightBarX） {{A}}\n...
@@ -7358,6 +7376,7 @@ Failed to load scene effects from with error: =读取场景效果失败，错误
 
 // KKS_Screencap.dll
 Can't render a screenshot here, try UI screenshot instead=这里无法渲染截图，请改用界面截图
+Writing UI screenshot to \\UserData\\cap\\KoikatsuSunshine-{{A}}_{{B}}-UI.png=正在将 UI 截图写入 \\UserData\\cap\\KoikatsuSunshine-{{A}}_{{B}}-UI.png
 3D rendered=3D 渲染
 Cutout=裁切
 Gradual=渐变
@@ -7844,6 +7863,45 @@ OnHeelInfoUpdate: Error\==OnHeelInfoUpdate：错误\=
 脚踝角度=脚踝角度
 高度修正=高度修正
 Advanced Panel (RightShift)=高级面板（右 Shift）
+高级面板 (RightShift)=高级面板（右 Shift）
+Heel:=高跟：
+Anim Path:=动画路径：
+Anim Name:=动画名称：
+Heels Settings: Right=高跟鞋设置：右腿
+Heels Settings: Left=高跟鞋设置：左腿
+Knee Bend Settings: Right=膝盖弯曲设置：右腿
+Knee Bend Settings: Left=膝盖弯曲设置：左腿
+以下参数不会保存到角色卡中，别忘了点击“保存高跟设置”=以下参数不会保存到角色卡中，别忘了点击“保存高跟设置”
+<鞋跟名称>=<鞋跟名称>
+<角色名称>=<角色名称>
+<动作组>=<动作组>
+<动作帧>=<动作帧>
+-- 未加载 --=-- 未加载 --
+保存 (全部动作)=保存 (全部动作)
+保存 (动作组)=保存 (动作组)
+保存 (动作帧)=保存 (动作帧)
+总计: {{A}}=总计: {{A}}
+名称:=名称:
+高跟:=高跟:
+动作组:=动作组:
+动作帧:=动作帧:
+高跟鞋设置: =高跟鞋设置: 
+屈膝修正设置: =屈膝修正设置: 
+脚踝+脚趾角度=脚踝+脚趾角度
+大腿角度=大腿角度
+膝盖角度=膝盖角度
+两腿同步=两腿同步
+ 两腿同步= 两腿同步
+激活=激活
+脚趾修正=脚趾修正
+脚踝修正=脚踝修正
+屈膝修正=屈膝修正
+自制姿势=自制姿势
+重新加载配置=重新加载配置
+动作修正=动作修正
+高跟配置=高跟配置
+自定义姿势 (兼容模式)=自定义姿势 (兼容模式)
+全部角色=全部角色
 
 // KKS_Studio_BetterPenetration.dll
 Auto-Target=自动瞄准
@@ -10051,6 +10109,10 @@ Failed to import modifiers from clipboard: =无法从剪贴板导入修改器：
 Select a bone transform on the left to show available controls.=在左侧选择一个骨骼变换以显示可用的控件。
 Press the ? button to see help tooltips when hovering over different controls.=按 ? 按钮后，将鼠标悬停在各控件上可查看帮助提示。
 You can open this menu at any time by setting an open hotkey in plugin settings (none by default).=在插件设置中设置打开快捷键后（默认无），可随时打开此菜单。
+Select a bone transform on the left to show available controls.\n\nPress the ? button to see help tooltips when hovering over different controls.\n\nYou can open this menu at any time by setting an open hotkey in plugin settings (none by default).=在左侧选择一个骨骼变换以显示可用的控件。\n\n按 ? 按钮后，将鼠标悬停在各控件上可查看帮助提示。\n\n在插件设置中设置打开快捷键后（默认无），可随时打开此菜单。
+ca_slot{{A}} (Slot {{B}})=ca_slot{{A}}（槽位 {{B}}）
+p_cf_head_bone (Body)=p_cf_head_bone（身体）
+cf_j_root (Body)=cf_j_root（身体）
 Global path: =全局路径：
       Relative path: =      相对路径：
 Other side bone: =另一侧骨骼：
@@ -13110,6 +13172,7 @@ Failed to Undo: =撤销失败：
 You can copy objects to clipboard by clicking the 'C' button in inspector, or by running the 'copy(object)' command in REPL. Structs are copied by value, classes by reference.=在检查器中点击“C”按钮，或在 REPL 中运行“copy(object)”命令，可将对象复制到剪贴板。结构体按值复制，类按引用复制。
 Clipboard contents can be used in REPL by running the 'paste(index)' command, or in inspector when invoking a method.=剪贴板内容可在 REPL 中通过运行“paste(index)”命令使用，也可在检查器中调用方法时使用。
 Press 'X' to remove item from clipboard, right click on it to open a menu with more options.=按“X”从剪贴板移除项目，右键单击可打开更多选项菜单。
+You can copy objects to clipboard by clicking the 'C' button in inspector, or by running the 'copy(object)' command in REPL. Structs are copied by value, classes by reference.\n\nClipboard contents can be used in REPL by running the 'paste(index)' command, or in inspector when invoking a method.\n\nPress 'X' to remove item from clipboard, right click on it to open a menu with more options.=在检查器中点击“C”按钮，或在 REPL 中运行“copy(object)”命令，可将对象复制到剪贴板。结构体按值复制，类按引用复制。\n\n剪贴板内容可在 REPL 中通过运行“paste(index)”命令使用，也可在调用方法时通过检查器使用。\n\n按“X”从剪贴板移除项目，右键单击可打开更多选项菜单。
 Unsupported type with generic parameters: =不支持带泛型参数的类型：
 Unsupported method with generic parameters: =不支持带泛型参数的方法：
 Unknown MemberInfo =未知的 MemberInfo
@@ -14981,7 +15044,18 @@ r:"^ (?<g0>[\S\s]+?) - Outfit (?<g1>[\S\s]+?)$"= ${g0} - 服装 ${g1}
 r:"^Slot (?<g0>[\S\s]+?) - $"=栏位 ${g0} -
 
 // KKS_Stiletto.dll：正则
-r:"^Current shoes: $"=当前鞋子：
+r:"^Current shoes: ([\S\s]+)$"=当前鞋子：$1
+r:"^Advanced Panel \(([\S\s]+)\)$"=高级面板（$1）
+r:"^Total: ([\S\s]+)$"=总计：$1
+r:"^Heels Settings: ([\S\s]+)$"=高跟鞋设置：$1
+r:"^Knee Bend Settings: ([\S\s]+)$"=膝盖弯曲设置：$1
 
 // KKS_StudioPseudoMaker.dll：正则
 r:"^Accessory (?<g0>-?[\d.,]+) $"=饰品 ${g0}
+
+// KKSABMX.dll：正则
+r:"^Advanced Bone Sliders - ([\S\s]+)$"=高级骨骼滑块 - $1
+r:"^Character: ([\S\s]+)$"=角色：$1
+
+// KKSAPI.dll：正则
+r:"^Author history: ([\S\s]+)$"=作者记录：$1

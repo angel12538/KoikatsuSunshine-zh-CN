@@ -1,8 +1,9 @@
 //
 // Dumped for Koikatsu Sunshine v1.0.1 (KoikatsuSunshine) by KKS_TextDump v1.4.5.0
 //
+// 注：原文与中文相同且无假名的条目在译文末尾附加了 XUnity 原生重定向标记 U+180E，以防止 FromLanguage=auto 二次机翻
 スイング=挥杆
-orz=orz
+orz=orz᠎
 立ち1=站姿1
 立ち2=站姿2
 立ち3=站姿3

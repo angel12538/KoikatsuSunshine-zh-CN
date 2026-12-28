@@ -1,11 +1,12 @@
 //
 // Dumped for Koikatsu Sunshine v1.0.1 (KoikatsuSunshine) by KKS_TextDump v1.4.5.0
 //
-水滴=水滴
+// 注：原文与中文相同且无假名的条目在译文末尾附加了 XUnity 原生重定向标记 U+180E，以防止 FromLanguage=auto 二次机翻
+水滴=水滴᠎
 キスマーク=唇印
 バラ=玫瑰
 陰陽=阴阳
-禁止=禁止
+禁止=禁止᠎
 ターゲット=靶心
 ネイティブライン=部落线纹
 スラッシュ=斩痕
@@ -14,7 +15,7 @@
 桜=樱花
 印=印记
 バーコード=条形码
-CAUTION=CAUTION
+CAUTION=CAUTION᠎
 なし=无
 ハート=爱心
 三日月=月牙

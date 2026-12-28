@@ -1,12 +1,13 @@
 //
 // Dumped for Koikatsu Sunshine v1.0.1 (KoikatsuSunshine) by KKS_TextDump v1.4.5.0
 //
+// 注：原文与中文相同且无假名的条目在译文末尾附加了 XUnity 原生重定向标记 U+180E，以防止 FromLanguage=auto 二次机翻
 波動・円=波动・圆
 波動・柱=波动・柱
 波動・斬=波动・斩
 液溜まり=液体积水
-液体A=液体A
-液体B=液体B
+液体A=液体A᠎
+液体B=液体B᠎
 ビーム・扇=光束・扇
 ビーム・剣=光束・剑
 バリア・円(緑)=屏障・圆(绿)
