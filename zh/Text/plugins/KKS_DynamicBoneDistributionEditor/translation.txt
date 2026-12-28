@@ -1,0 +1,7 @@
+// KKS_DynamicBoneDistributionEditor.dll
+#enable fallback
+Damping=阻尼
+Inertia=惯性
+Radius=碰撞半径
+Force=外力
+Search=搜索

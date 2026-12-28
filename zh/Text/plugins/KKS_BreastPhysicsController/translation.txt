@@ -1,6 +1,5 @@
 // KKS_BreastPhysicsController.dll
 #enable fallback
-Plain=私服
 Tops=上衣
 Damping=阻尼
 to=至

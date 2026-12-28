@@ -3,8 +3,6 @@
 
 // 插件专属覆盖（避免污染其他插件或 Mod 词条）
 Dummy=虚拟
-Plain=私服
-Add=添加
 Body=身体
 BODY=身体
 Frame=边框

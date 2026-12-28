@@ -3,3 +3,4 @@
 Mask=遮罩
 Feather=羽化
 Normal=法线
+Add=相加
